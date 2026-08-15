@@ -2,8 +2,7 @@
 
 A production-ready **Task Manager Web Application** built using the MERN stack with role-based access, AI-powered task creation, and advanced reporting features.
 
-**Live Demo:** https://task-manager-application-seven-ashen.vercel.app/  
-**GitHub Repo:** https://github.com/munnadotin/Task-Manager-Application  
+**GitHub Repo:** https://github.com/niraj8607/TaskFlow
 
 https://github.com/user-attachments/assets/e6aebbf4-d6a6-4397-bbb8-e2405d29db52
 
